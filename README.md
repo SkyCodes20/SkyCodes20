@@ -19,7 +19,7 @@ My personal portfolio and an evolving collection of projects, developer tools an
 
 Built with HTML, CSS and vanilla JavaScript, featuring an interactive DSA practice space, personal journal, Markdown writing desk and more.
 
-[Live Website](https://starverse.pages.dev) · [Source Code](https://github.com/SkyCodes20/my-little-universe)
+[Live Website](https://starverse.pages.dev) · [Source Code](https://github.com/SkyCodes20/starverse)
 
 ### 🛠️ Technologies
 
