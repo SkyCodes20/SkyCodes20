@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hey, I'm Sarthak 👋
 
-<!--
-**SkyCodes20/SkyCodes20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science undergraduate (Class of 2029) interested in software engineering, full-stack development and problem-solving.
 
-Here are some ideas to get you started:
+### Currently learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Data Structures and Algorithms using Java
+- Frontend development with HTML, CSS and JavaScript
+- Backend development with Python
+- Core computer science fundamentals
+
+### Connect with me
+
+[LinkedIn](https://www.linkedin.com/in/sarthak-agarwal-65b79643a/) |
+[LeetCode](https://leetcode.com/u/SarthakAgarwal19/) |
+[Portfolio](https://sarthak-little-universe.docilebee4096.chatgpt.site)
+
+---
+
+*Always curious. Always learning.*
